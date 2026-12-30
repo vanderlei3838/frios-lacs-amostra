@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frios Lacs Avaré — Vídeos de propaganda</title>
+<style>body{margin:0;font-family:Arial,sans-serif;background:#071c3a;color:#fff;text-align:center}
+header{padding:22px 14px 8px}h1{margin:0;font-size:26px;color:#ffd640}p{color:#dbe7ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:16px;max-width:1100px;margin:auto}
+.card{background:#0d2c57;border-radius:16px;padding:12px}video{width:100%;border-radius:12px;background:#000}
+h2{font-size:17px;margin:10px 0 4px}footer{padding:10px 14px 28px;color:#dbe7ff;font-size:15px}</style></head><body>
+<header><h1>FRIOS LACS AVARÉ</h1><p>Vídeos de propaganda para analisar — toque em cada vídeo e veja com som 🔊</p></header>
+<div class="grid" id="g"></div>
+<footer>Rua Dr. Félix Fagundes, 390 — Vila Timóteo, Avaré/SP<br>WhatsApp (14) 99706-5926<br><br>Produzido por Vanderlei Apps</footer>
+<script>
+const v=[["01-fachada-atacado-varejo","1. Frios Lacs Avaré — atacado e varejo"],["02-placa-frios-congelados","2. Frios, congelados e mercearia"],["03-van-entrega-gratis","3. Entrega grátis em Avaré"],["04-queijos-e-frios","4. Queijos e frios"],["05-congelados-mercearia","5. Congelados e mercearia"],["06-horario-e-pedido","6. Horário e pedido"]];
+document.getElementById('g').innerHTML=v.map(x=>`<div class="card"><video controls playsinline preload="metadata" src="${x[0]}-AMOSTRA.mp4"></video><h2>${x[1]}</h2></div>`).join('');
+document.addEventListener('contextmenu',e=>{if(e.target.tagName==='VIDEO')e.preventDefault()});
+</script></body></html>
